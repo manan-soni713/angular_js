@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 4</title>
+    <script src="angular.js"></script>
+</head>
+<body ng-app="">
+    Enter Number 1:
+    <input type="number" ng-model="no1"><br><br>
+    Enter Number 2:
+    <input type="number" ng-model="no2"><br><br>
+
+    <p>Addition is {{no1+no2}}</p>
+    <p>Substraction is{{no1-no2}}</p>
+    <p>Multiplication is {{no1*no2}}</p>
+    <p>Division is {{no2!=0?no1/no2:0}}</p>
+    <p>Maximum is {{no1 > no2?no1+ 'is Greater':no2+' is Greater'}}</p>
+    <p>Minimum is {{no1 < no2?no1+'is Minimim':no2+' is Greater'}}</p>
+</body>
+</html>

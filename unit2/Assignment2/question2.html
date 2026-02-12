@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 2</title>
+    <script src="angular.js"></script>
+</head>
+<body>
+    <div id="app1">
+        <p>3 + 4 = {{3+4}}</p>
+    </div>
+    <div id="app2">
+        <p>3 * 4 = {{3 * 4}}</p>
+    </div>
+    <script>
+        const makeNgApp = elementID => {
+            angular.element(document.getElementById(elementID)).ready(() => {
+                angular.bootstrap(document.getElementById(elementID));
+            })
+        }
+
+        let appElement = ["app1","app2"];
+        appElement.forEach((element)=>{
+            makeNgApp(element);
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angular JS Demo</title>
+    <script src="angular.js"></script>
+</head>
+<body ng-app="" ng-init="no=7;no2=11">
+<p>The Aaddition of 2 + 3 using Angular Expression {{2+3}}</p>
+<p>The 3 is {{3%2==0?'Even':'Odd'}}</p> 
+<p>Enter Number: <input type="number" ng-model="no"/></p>
+<h2>User input <div ng-bind="no"></div></h2>
+<p>The {{no}} is  {{no%2==0?'Even':'Odd'}}</p>
+<p>The {{no}} + {{no2}} = {{no+no2}}</p>
+<p>The Value of no2 = {{no2}}</p>
+
+</body>
+</html>

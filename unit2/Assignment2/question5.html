@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question 5</title>
+    <script src="angular.js"></script>
+</head>
+<body ng-app="" ng-init="userName='Manan';size='20px'">
+    Name: <input type="text" ng-model="userName">
+    <p>Background Color: <input type="color" ng-model="bgColor"></p>
+    Text Color: <input type="color" ng-model="txtColor">
+    <p>Font Size: <select ng-model="size">
+        <option value="20px">20</option>
+        <option value="24px">24</option>
+        <option value="28px">28</option>
+        <option value="32px">32</option>
+    </select></p>
+    <p style="height: 80px; width: 180px; font-size: {{size}}; color: {{txtColor}}; background-color: {{bgColor}};" ng-bind="userName">
+
+</body>
+</html>
